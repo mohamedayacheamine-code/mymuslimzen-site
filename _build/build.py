@@ -19,6 +19,16 @@ def e(s):
 
 
 def page(lang):
+    film = ""
+    if lang == "fr":
+        film = """<section id="video" class="alt"><div class="wrap">
+  <div class="eyebrow">Présentation vidéo · 1 minute</div>
+  <h2>MyMuslim Zen en une minute</h2>
+  <p class="sub">Les horaires, le Coran, la Qibla et le coach de récitation par IA, présentés en vidéo. Présentatrice et voix générées par IA.</p>
+  <div class="film"><video controls playsinline preload="none" poster="/assets/video/presentation-fr.webp" aria-label="Vidéo de présentation de MyMuslim Zen">
+    <source src="/assets/video/presentation-fr.mp4" type="video/mp4"></video></div>
+</div></section>
+"""
     t = T[lang]
     rtl = lang == "ar"
     mailto = f"mailto:{MAIL}?subject={t['tester_subject_url']}"
@@ -119,6 +129,7 @@ def page(lang):
   </div>
 </div></section>
 
+{film}
 <section id="demo" class="alt"><div class="wrap">
   <div class="eyebrow">{t['demo_eyebrow']}</div>
   <h2>{t['demo_h2']}</h2>

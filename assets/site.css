@@ -144,3 +144,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--mut);fon
 @media (max-width:900px){.hero-grid,.how{grid-template-columns:1fr}.hero{padding-top:40px}.hero-media{margin-top:10px}.stats{grid-template-columns:repeat(2,1fr)}.demo{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.tabs button{flex:none}.pane{flex-direction:column;text-align:center;gap:18px}.pane figcaption p{margin-inline:auto}.priv{grid-template-columns:1fr}}
 @media (max-width:560px){.hide-sm{display:none}.aigrid,.grid{grid-template-columns:1fr}.phone{width:260px}.f1{inset-inline-start:-2%;top:8%}.f2{inset-inline-end:-2%;bottom:14%}.float{max-width:190px;font-size:.76rem}.band{padding:26px}.stat b{font-size:1.35rem}.stat{padding:16px}section{padding:64px 0}.nav{gap:10px}.brand{font-size:1rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.film{max-width:960px;margin:34px auto 0;border-radius:22px;overflow:hidden;border:1px solid rgba(231,194,122,.3);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#06111a}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9}
