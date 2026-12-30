@@ -19,14 +19,24 @@ def e(s):
 
 
 def page(lang):
-    film = ""
-    if lang == "fr":
-        film = """<section id="video" class="alt"><div class="wrap">
-  <div class="eyebrow">Présentation vidéo · 1 minute</div>
-  <h2>MyMuslim Zen en une minute</h2>
-  <p class="sub">Les horaires, le Coran, la Qibla et le coach de récitation par IA, présentés en vidéo. Présentatrice et voix générées par IA.</p>
-  <div class="film"><video controls playsinline preload="none" poster="/assets/video/presentation-fr.webp" aria-label="Vidéo de présentation de MyMuslim Zen">
-    <source src="/assets/video/presentation-fr.mp4" type="video/mp4"></video></div>
+    FILM = {
+        "fr": ("Présentation vidéo · 1 minute", "MyMuslim Zen en une minute",
+               "Les horaires, le Coran, la Qibla et le coach de récitation par IA, présentés en vidéo. Présentatrice et voix générées par IA.",
+               "Vidéo de présentation de MyMuslim Zen"),
+        "en": ("Video tour · under a minute", "MyMuslim Zen in under a minute",
+               "Prayer times, the Quran, Qibla and the AI recitation coach, in a short video. AI-generated voice.",
+               "MyMuslim Zen presentation video"),
+        "ar": ("عرض بالفيديو · دقيقة واحدة", "MyMuslim Zen في دقيقة",
+               "المواقيت والقرآن والقبلة ومدرّب التلاوة بالذكاء الاصطناعي في فيديو قصير. صوت مُولَّد بالذكاء الاصطناعي.",
+               "فيديو تعريفي بتطبيق MyMuslim Zen"),
+    }
+    fe, fh, fs, fa = FILM[lang]
+    film = f"""<section id="video" class="alt"><div class="wrap">
+  <div class="eyebrow">{fe}</div>
+  <h2>{fh}</h2>
+  <p class="sub">{fs}</p>
+  <div class="film"><video controls playsinline preload="none" poster="/assets/video/presentation-{lang}.webp" aria-label="{fa}">
+    <source src="/assets/video/presentation-{lang}.mp4" type="video/mp4"></video></div>
 </div></section>
 """
     t = T[lang]
