@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — MyMuslim Zen</title>
+<meta name="robots" content="index,follow">
+<style>
+:root { color-scheme: dark; --fg:#eaf2ef; --mut:#9db1ad; --bg:#07121a; --acc:#3ccfa0; --line:#1d3444; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:780px; margin:0 auto; padding:24px 20px 64px; }
+h1 { font-size:1.7rem; color:var(--acc); } h2 { margin-top:2.2rem; } h3 { margin-top:1.6rem; }
+a { color:var(--acc); } hr { border:0; border-top:1px solid var(--line); margin:2rem 0; }
+table { border-collapse:collapse; width:100%; margin:1rem 0; font-size:.95rem; }
+th,td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+.lang { font-weight:600; }
+header { border-bottom:1px solid var(--line); background:rgba(7,18,26,.9); position:sticky; top:0; }
+.top { max-width:780px; margin:0 auto; padding:14px 20px; }
+.brand { color:var(--fg); font-weight:700; text-decoration:none; }
+td,th { background:#0f2230; }
+</style>
+</head>
+<body>
+<header><div class="top"><a href="./" class="brand">← MyMuslim Zen</a></div></header>
+<main>
+<h1>Politique de confidentialité — MyMuslim Zen</h1>
+<p class="lang"><a href="#fr">Français</a> · <a href="#en">English</a></p>
+<hr>
+<h2 id="fr">Politique de confidentialité</h2>
+<p>Dernière mise à jour : 27 décembre 2026</p>
+<p>Éditeur de l'application : MyMuslim Zen<br>
+Contact : <a href="mailto:contact@mymuslimzen.fr">contact@mymuslimzen.fr</a></p>
+<p>MyMuslim Zen (« l'application ») est une application de pratique religieuse : horaires de<br>
+prière et Adhan, Coran, Qibla, hadiths, invocations, guides de la Omra et du Hajj, visite virtuelle,<br>
+apprentissage du Coran.</p>
+<h3>1. En résumé</h3>
+<ul><li>Pas de compte, pas de publicité, pas de traceur publicitaire, pas d'outil de mesure d'audience, pas de revente de données.</li><li>L'éditeur n'exploite aucun serveur : <strong>il ne reçoit aucune de vos données</strong>.</li><li>Vos réglages, votre position enregistrée, votre suivi des prières et votre progression restent <strong>sur votre téléphone</strong>.</li><li>Certaines fonctions interrogent des services en ligne tiers, uniquement lorsque vous les utilisez. Ils sont listés ci-dessous.</li></ul>
+<h3>2. Données conservées sur votre téléphone</h3>
+<table><thead><tr><th>Donnée</th><th>Pourquoi</th></tr></thead><tbody>
+<tr><td>Position enregistrée (coordonnées et nom de la ville)</td><td>Calculer les horaires de prière et la direction de la Qibla, sur le téléphone</td></tr>
+<tr><td>Réglages (méthode de calcul, sons, langue, notifications)</td><td>Faire fonctionner l'application selon vos choix</td></tr>
+<tr><td>Suivi des prières, khatms, objectifs de lecture, favoris</td><td>Afficher vos statistiques</td></tr>
+<tr><td>Progression d'apprentissage du Coran</td><td>Répétition espacée et bilans</td></tr>
+<tr><td>Textes et sons téléchargés (Coran, hadiths, Adhans, modèle de reconnaissance)</td><td>Utilisation hors ligne</td></tr>
+<tr><td>Enregistrements de vos récitations</td><td><strong>Seulement si</strong> vous activez « Garder mes récitations »</td></tr>
+<tr><td>Clé API d'un service de transcription</td><td><strong>Seulement si</strong> vous la saisissez ; chiffrée par le Keystore Android, jamais affichée</td></tr></tbody></table>
+<p>Ces données ne quittent pas le téléphone, sauf dans les cas décrits au point 3 et par la sauvegarde<br>
+Android si vous l'avez activée (voir point 5). Vous pouvez les effacer à tout moment : Paramètres<br>
+du téléphone &gt; Applications &gt; MyMuslim Zen &gt; Stockage &gt; Effacer les données, ou en désinstallant<br>
+l'application. Les enregistrements de récitation se suppriment aussi depuis l'application.</p>
+<h3>3. Données envoyées à des services tiers</h3>
+<h4>3.1 Localisation</h4>
+<p>L'application demande l'accès à votre <strong>position approximative</strong>, uniquement lorsque vous appuyez sur<br>
+« Utiliser ma position actuelle ». Elle n'y accède jamais en arrière-plan. Vous pouvez aussi saisir<br>
+une ville à la main, sans donner accès à votre position.</p>
+<ul><li>Les horaires et la Qibla sont calculés <strong>sur le téléphone</strong> : votre position n'est pas envoyée pour cela.</li><li><strong>Mosquées proches</strong> : quand vous ouvrez cet écran, vos coordonnées et un rayon de 15 km sont envoyés à OpenStreetMap (services Overpass : overpass-api.de, ou overpass.kumi.systems en secours) pour obtenir la liste des mosquées.</li><li><strong>Nom de la ville</strong> : le nom de lieu est obtenu par le service de géocodage d'Android (fourni par le fabricant ou Google, selon votre téléphone). Si ce service ne répond pas, la ville tapée ou vos coordonnées sont envoyées à Nominatim (OpenStreetMap Foundation).</li></ul>
+<h4>3.2 Contenus</h4>
+<p>Pour afficher ou télécharger un contenu, l'application contacte : api.alquran.cloud (texte et<br>
+traductions du Coran), cdn.islamic.network (récitations audio), cdn.jsdelivr.net (hadiths),<br>
+upload.wikimedia.org (catalogue d'Adhans), huggingface.co (modèle de reconnaissance vocale, téléchargé<br>
+une fois à votre demande). Ces requêtes ne contiennent que le contenu demandé.</p>
+<p>Comme pour toute connexion Internet, ces services reçoivent l'adresse IP de votre téléphone et des<br>
+informations techniques (type d'application). Ils les traitent selon leurs propres politiques.</p>
+<h4>3.3 Microphone et récitation</h4>
+<p>Le menu « Apprendre le Coran » utilise le microphone **uniquement pendant une récitation que vous<br>
+lancez**. Selon le moteur de reconnaissance choisi dans les réglages :</p>
+<ul><li><strong>Modèle sur le téléphone</strong> (par défaut une fois téléchargé) : votre voix est analysée <strong>sur le téléphone</strong>. Rien n'est envoyé.</li><li><strong>Reconnaissance du système</strong> : votre voix est traitée par le service de reconnaissance vocale de votre téléphone (souvent Google), selon les règles de ce fournisseur. L'application le signale dans ses réglages.</li><li>L'audio n'est conservé que si vous activez « Garder mes récitations », et seulement sur le téléphone.</li></ul>
+<h4>3.4 Option « abonnement IA » (facultative)</h4>
+<p>Si vous choisissez ce moteur, saisissez une clé API <strong>et</strong> cochez l'accord d'envoi, l'audio de vos<br>
+récitations est envoyé au service de transcription compatible OpenAI que vous avez configuré (par défaut<br>
+api.openai.com ; par exemple Groq), avec votre clé. Ce service agit selon le contrat qui vous lie à lui ; l'éditeur ne<br>
+reçoit ni l'audio ni la transcription. Vous pouvez retirer votre accord ou effacer la clé à tout moment<br>
+dans les réglages.</p>
+<h3>4. Ce que l'application ne fait pas</h3>
+<ul><li>Pas de publicité, ni d'identifiant publicitaire, ni de profilage.</li><li>Pas d'outil d'analyse d'audience ni de rapport de plantage envoyé à l'éditeur.</li><li>Pas d'accès aux contacts, photos, fichiers, agenda ou SMS.</li><li>Pas de localisation en arrière-plan.</li><li>Aucune vente ni location de données.</li></ul>
+<h3>5. Sauvegarde Android</h3>
+<p>Si la sauvegarde Google est activée sur votre téléphone, Android peut sauvegarder vos réglages,<br>
+votre position enregistrée, votre suivi des prières et votre progression dans votre compte Google,<br>
+chiffrés, selon les règles de Google. Les enregistrements de votre voix, la clé API et les fichiers<br>
+téléchargés (Coran, hadiths, Adhans, modèle vocal) ne sont pas sauvegardés dans le cloud. Lors d'un<br>
+transfert direct vers un nouveau téléphone, vos enregistrements peuvent être copiés avec le reste. L'éditeur n'y a pas accès.<br>
+Vous pouvez la désactiver dans les paramètres du téléphone.</p>
+<h3>6. Bases légales (RGPD)</h3>
+<p>L'éditeur ne collectant pas vos données, il n'en est pas destinataire. Pour les traitements faits par<br>
+l'application sur votre téléphone et les envois décrits au point 3 :</p>
+<ul><li>localisation et contenus : exécution du service que vous demandez (art. 6.1.b RGPD) et votre autorisation Android, révocable à tout moment ;</li><li>microphone et option en ligne : votre consentement (art. 6.1.a), donné par l'autorisation du micro et, pour l'option en ligne, par la case d'accord. Vous pouvez le retirer à tout moment.</li></ul>
+<p>Aucune décision automatisée produisant des effets juridiques n'est prise.</p>
+<h3>7. Vos droits</h3>
+<p>Vous disposez des droits d'accès, de rectification, d'effacement, d'opposition, de limitation et de<br>
+portabilité. Vos données étant sur votre téléphone, vous les exercez directement (effacement des<br>
+données ou désinstallation). Pour toute question : <a href="mailto:contact@mymuslimzen.fr.">contact@mymuslimzen.fr.</a> Vous<br>
+pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+<h3>8. Enfants</h3>
+<p>L'application ne vise pas spécifiquement les enfants de moins de 13 ans et ne collecte sciemment<br>
+aucune donnée les concernant.</p>
+<h3>9. Sécurité</h3>
+<p>Toutes les connexions se font en HTTPS. La clé API éventuelle est chiffrée (AES-GCM, Keystore Android).</p>
+<h3>10. Modifications</h3>
+<p>En cas de changement, cette page est mise à jour et la date ci-dessus modifiée. Un changement<br>
+important (nouvelle donnée envoyée) sera signalé dans l'application.</p>
+<hr>
+<h2 id="en">Privacy Policy</h2>
+<p>Last updated: December 27, 2026</p>
+<p>App publisher: MyMuslim Zen<br>
+Contact: <a href="mailto:contact@mymuslimzen.fr">contact@mymuslimzen.fr</a></p>
+<p>MyMuslim Zen ("the app") is a religious practice app: prayer times and Adhan, Quran, Qibla,<br>
+hadith, supplications, Umrah and Hajj guides, virtual tour, Quran learning.</p>
+<h3>1. Summary</h3>
+<ul><li>No account, no ads, no advertising trackers, no analytics, no sale of data.</li><li>The publisher runs no server: <strong>it receives none of your data</strong>.</li><li>Your settings, saved location, prayer log and progress stay <strong>on your phone</strong>.</li><li>Some features query third-party online services, only when you use them. They are listed below.</li></ul>
+<h3>2. Data stored on your phone</h3>
+<table><thead><tr><th>Data</th><th>Why</th></tr></thead><tbody>
+<tr><td>Saved location (coordinates and city name)</td><td>Compute prayer times and Qibla direction, on the phone</td></tr>
+<tr><td>Settings (calculation method, sounds, language, notifications)</td><td>Run the app the way you chose</td></tr>
+<tr><td>Prayer log, khatms, reading goals, favourites</td><td>Show your statistics</td></tr>
+<tr><td>Quran learning progress</td><td>Spaced repetition and reviews</td></tr>
+<tr><td>Downloaded texts and audio (Quran, hadith, Adhans, speech model)</td><td>Offline use</td></tr>
+<tr><td>Recordings of your recitations</td><td><strong>Only if</strong> you turn on "Keep my recitations"</td></tr>
+<tr><td>API key of a transcription service</td><td><strong>Only if</strong> you enter one; encrypted with the Android Keystore, never displayed</td></tr></tbody></table>
+<p>This data does not leave your phone, except as described in section 3 and through Android backup if<br>
+enabled (section 5). You can erase it at any time: phone Settings &gt; Apps &gt; MyMuslim Zen &gt;<br>
+Storage &gt; Clear data, or by uninstalling the app. Recitation recordings can also be deleted in the app.</p>
+<h3>3. Data sent to third-party services</h3>
+<h4>3.1 Location</h4>
+<p>The app asks for your <strong>approximate location</strong> only when you tap "Use my current location". It never<br>
+accesses it in the background. You can also type a city instead of granting location access.</p>
+<ul><li>Prayer times and Qibla are computed <strong>on the phone</strong>: your location is not sent for that.</li><li><strong>Nearby mosques</strong>: when you open this screen, your coordinates and a 15 km radius are sent to OpenStreetMap (Overpass services: overpass-api.de, or overpass.kumi.systems as a fallback) to get the list of mosques.</li><li><strong>City name</strong>: the place name comes from Android's geocoding service (provided by your phone maker or Google). If it does not respond, the typed city or your coordinates are sent to Nominatim (OpenStreetMap Foundation).</li></ul>
+<h4>3.2 Content</h4>
+<p>To display or download content, the app contacts: api.alquran.cloud (Quran text and translations),<br>
+cdn.islamic.network (audio recitations), cdn.jsdelivr.net (hadith), upload.wikimedia.org (Adhan<br>
+catalogue), huggingface.co (speech recognition model, downloaded once at your request). These requests<br>
+contain only the requested content.</p>
+<p>As with any Internet connection, these services receive your phone's IP address and technical<br>
+information (app type). They process it under their own policies.</p>
+<h4>3.3 Microphone and recitation</h4>
+<p>The "Learn the Quran" menu uses the microphone <strong>only during a recitation you start</strong>. Depending on the<br>
+recognition engine chosen in settings:</p>
+<ul><li><strong>On-device model</strong> (default once downloaded): your voice is analysed <strong>on the phone</strong>. Nothing is sent.</li><li><strong>System recognition</strong>: your voice is processed by your phone's speech recognition service (often Google), under that provider's rules. The app says so in its settings.</li><li>Audio is kept only if you turn on "Keep my recitations", and only on the phone.</li></ul>
+<h4>3.4 "AI subscription" option (optional)</h4>
+<p>If you choose this engine, enter an API key <strong>and</strong> tick the consent box, the audio of your recitations<br>
+is sent to the OpenAI-compatible transcription service you configured (api.openai.com by default; Groq,<br>
+for example), with your key. That service acts under your own agreement with it; the publisher receives neither the audio nor<br>
+the transcript. You can withdraw consent or delete the key at any time in settings.</p>
+<h3>4. What the app does not do</h3>
+<ul><li>No ads, advertising ID or profiling.</li><li>No analytics or crash reports sent to the publisher.</li><li>No access to contacts, photos, files, calendar or SMS.</li><li>No background location.</li><li>No sale or rental of data.</li></ul>
+<h3>5. Android backup</h3>
+<p>If Google backup is turned on for your phone, Android may back up your settings, saved location,<br>
+prayer tracking and learning progress to your Google account, encrypted, under Google's rules. Your<br>
+voice recordings, the API key and downloaded files (Quran, hadiths, Adhans, speech model) are not<br>
+backed up to the cloud. During a direct transfer to a new phone, your recordings may be copied along<br>
+with the rest. The publisher has no access to it. You can turn it off in<br>
+your phone settings.</p>
+<h3>6. Legal bases (GDPR)</h3>
+<p>Since the publisher does not collect your data, it does not receive it. For processing done by the app<br>
+on your phone and the transfers described in section 3:</p>
+<ul><li>location and content: performance of the service you request (Art. 6(1)(b) GDPR) and your Android permission, revocable at any time;</li><li>microphone and online option: your consent (Art. 6(1)(a)), given through the microphone permission and, for the online option, the consent box. You may withdraw it at any time.</li></ul>
+<p>No automated decision with legal effects is made.</p>
+<h3>7. Your rights</h3>
+<p>You have the rights of access, rectification, erasure, objection, restriction and portability. As your<br>
+data is on your phone, you exercise them directly (clear data or uninstall). For any question:<br>
+<a href="mailto:contact@mymuslimzen.fr.">contact@mymuslimzen.fr.</a> You may also lodge a complaint with your data protection<br>
+authority (in France, the CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+<h3>8. Children</h3>
+<p>The app is not specifically aimed at children under 13 and does not knowingly collect data about them.</p>
+<h3>9. Security</h3>
+<p>All connections use HTTPS. Any API key is encrypted (AES-GCM, Android Keystore).</p>
+<h3>10. Changes</h3>
+<p>If this policy changes, this page is updated along with the date above. A significant change (new data<br>
+sent) will be announced in the app.</p>
+</main></body>
+</html>

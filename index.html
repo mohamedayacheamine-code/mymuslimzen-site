@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyMuslim Zen — Prière, Coran, Qibla et apprentissage du Coran</title>
+<meta name="description" content="MyMuslim Zen : horaires de prière et Adhan, Coran, Qibla, hadiths, invocations et un coach de récitation qui vous écoute. Sans compte, sans publicité, vos données restent sur votre téléphone.">
+<style>
+:root{--bg:#07121a;--bg2:#0c1c26;--card:#0f2230;--line:#1d3444;--fg:#eaf2ef;--mut:#9db1ad;--acc:#3ccfa0;--gold:#e7c27a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden;margin:0;background:radial-gradient(1200px 600px at 75% -10%,#123a3a 0%,transparent 60%),var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(7,18,26,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--fg);font-size:1.1rem}
+.logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(140deg,#1f7a6b,#0d3b3f);display:grid;place-items:center;box-shadow:inset 0 0 0 1px #2c5a55}
+.tag{color:var(--mut);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.nav .sp{flex:1}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-weight:600;font-size:.92rem}
+.btn.pri{background:var(--acc);color:#04211a;border-color:var(--acc)}
+.btn.soon{cursor:default;opacity:.85}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:72px 0 56px}
+.eyebrow{color:var(--acc);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.08;margin:.5rem 0 1rem;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mut);font-size:1.12rem;max-width:34rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.phones{display:flex;gap:14px;justify-content:center;perspective:1200px}
+.phone{width:190px;border-radius:30px;background:#050c11;border:1px solid #23394a;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.phone:nth-child(2){transform:translateY(-26px)}
+.scr{border-radius:22px;background:linear-gradient(180deg,#0f2a33,#0a1820);padding:14px 12px;min-height:350px;font-size:.72rem}
+.scr h4{margin:2px 0 8px;font-size:.95rem}
+.pill{background:#12313b;border:1px solid #1f4450;border-radius:12px;padding:8px 10px;margin:7px 0;display:flex;justify-content:space-between}
+.pill.on{border-color:var(--acc);color:var(--acc)}
+.big{font-size:1.5rem;font-weight:800;margin:4px 0 2px}
+.ar{font-size:1.15rem;direction:rtl;text-align:right;line-height:2}
+.ok{color:var(--acc)}.ko{color:#ff7a7a;text-decoration:underline wavy #ff7a7a}
+.compass{width:120px;height:120px;border-radius:50%;margin:16px auto;border:2px solid #2c5a55;position:relative;background:radial-gradient(circle,#123a3a,#0a1820)}
+.compass:after{content:"";position:absolute;left:50%;top:14px;width:4px;height:46px;margin-left:-2px;background:var(--gold);border-radius:2px;transform-origin:50% 46px;transform:rotate(119deg)}
+section{padding:56px 0}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 .6rem;letter-spacing:-.01em}
+.sub{color:var(--mut);max-width:44rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card b{display:block;margin-bottom:4px}
+.card p{margin:0;color:var(--mut);font-size:.92rem}
+.ico{font-size:1.4rem;margin-bottom:8px}
+.band{background:linear-gradient(120deg,#0f2a2a,#0d1f2b);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.steps{display:grid;gap:10px}
+.step{display:flex;gap:12px;align-items:flex-start}
+.n{flex:none;width:28px;height:28px;border-radius:50%;background:#12313b;border:1px solid var(--acc);color:var(--acc);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.priv{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.support{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-top:10px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+@media (max-width:900px){.hero,.band{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.priv{grid-template-columns:1fr}.phone:nth-child(3){display:none}.tag{display:none}}
+@media (max-width:420px){.nav .btn.pri{display:none}}
+@media (max-width:520px){.nav .btn.pri{padding:8px 10px;font-size:.8rem}.brand{font-size:1rem}.grid{grid-template-columns:1fr}.phone{width:160px}.phone:nth-child(1){display:none}.nav .btn:not(.pri){display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.2A7 7 0 1 1 15.5 3.5Z" fill="#e7c27a"/><circle cx="17.5" cy="7.5" r="1.4" fill="#e7c27a"/></svg>
+  </span>MyMuslim Zen</a>
+  <span class="tag">Prière · Coran · Sérénité</span>
+  <span class="sp"></span>
+  <a class="btn" href="politique-confidentialite.html">Confidentialité</a>
+  <span class="btn pri soon" title="Publication en préparation">Bientôt sur Google Play</span>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">MyMuslim Zen</div>
+      <h1>Prière, Coran, Qibla — et un <em>coach de récitation</em> qui vous écoute</h1>
+      <p class="lead">Les horaires de prière et l'Adhan à l'heure, le Coran à lire et à écouter, la Qibla, les hadiths et les invocations. Et pour apprendre : récitez, l'application suit votre lecture et vous montre les mots à revoir.</p>
+      <div class="cta">
+        <a class="btn pri" href="#fonctions">Découvrir les fonctions</a>
+        <a class="btn" href="#vie-privee">Vos données restent chez vous</a>
+      </div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone"><div class="scr">
+        <div style="color:var(--mut)">Prochaine prière</div>
+        <div class="big">Maghrib</div><div class="ok">dans 01 h 12</div>
+        <div class="pill"><span>Fajr</span><span>06:58</span></div>
+        <div class="pill"><span>Dhuhr</span><span>12:54</span></div>
+        <div class="pill"><span>Asr</span><span>15:16</span></div>
+        <div class="pill on"><span>Maghrib</span><span>17:12</span></div>
+        <div class="pill"><span>Isha</span><span>18:41</span></div>
+      </div></div>
+      <div class="phone"><div class="scr">
+        <h4>Apprendre le Coran</h4>
+        <div style="color:var(--mut)">Récitation en cours…</div>
+        <div class="ar" lang="ar"><span class="ok">بِسْمِ ٱللَّهِ</span> <span class="ok">ٱلرَّحْمَٰنِ</span> <span class="ko">ٱلرَّحِيمِ</span></div>
+        <div class="pill"><span>Mots justes</span><span class="ok">2 / 3</span></div>
+        <div class="pill"><span>À revoir demain</span><span>1</span></div>
+        <div class="pill on"><span>Analyse sur le téléphone</span><span>✓</span></div>
+      </div></div>
+      <div class="phone"><div class="scr">
+        <h4>Qibla</h4>
+        <div class="compass"></div>
+        <div style="text-align:center" class="ok">119° — direction de La Mecque</div>
+        <div class="pill"><span>Mosquées proches</span><span>›</span></div>
+      </div></div>
+    </div>
+  </div>
+
+  <section id="fonctions">
+    <div class="eyebrow">Tout-en-un</div>
+    <h2>Ce que MyMuslim Zen inclut</h2>
+    <p class="sub">Une seule application pour la pratique de chaque jour, pensée pour rester simple, sobre et utilisable hors ligne.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🕌</div><b>Horaires et Adhan</b><p>Calculés sur le téléphone selon votre ville, avec plusieurs méthodes de calcul et choix de l'Adhan.</p></div>
+      <div class="card"><div class="ico">📖</div><b>Coran</b><p>Texte arabe, traduction et récitation audio, avec reprise de lecture et objectifs de khatm.</p></div>
+      <div class="card"><div class="ico">🎙️</div><b>Apprendre le Coran</b><p>Récitez : l'application suit votre lecture, colore les mots à revoir et planifie les révisions.</p></div>
+      <div class="card"><div class="ico">🧭</div><b>Qibla</b><p>La direction de La Mecque à la boussole, où que vous soyez.</p></div>
+      <div class="card"><div class="ico">📜</div><b>Hadiths</b><p>Des recueils de hadiths à parcourir, lisibles hors ligne une fois téléchargés.</p></div>
+      <div class="card"><div class="ico">🤲</div><b>Invocations</b><p>Les invocations du quotidien, classées par situation : repas, maison, sommeil…</p></div>
+      <div class="card"><div class="ico">📿</div><b>Tasbih</b><p>Un compteur de dhikr simple, avec vos objectifs.</p></div>
+      <div class="card"><div class="ico">🗺️</div><b>Mosquées proches</b><p>Les mosquées autour de vous, à partir des données OpenStreetMap.</p></div>
+      <div class="card"><div class="ico">🕋</div><b>Omra et Hajj</b><p>Des guides pas à pas pour préparer le pèlerinage.</p></div>
+      <div class="card"><div class="ico">🥽</div><b>Visite virtuelle</b><p>Les étapes du pèlerinage en 3D : la Ka'ba, Safa et Marwa, Mina, Arafat.</p></div>
+      <div class="card"><div class="ico">✅</div><b>Suivi des prières</b><p>Votre régularité et vos statistiques, gardées sur le téléphone.</p></div>
+      <div class="card"><div class="ico">🌍</div><b>Trois langues</b><p>Français, anglais et arabe, avec affichage de droite à gauche.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="band">
+      <div>
+        <div class="eyebrow">Apprentissage</div>
+        <h2>Récitez, l'application vous écoute</h2>
+        <p class="sub">Le coach de récitation compare ce que vous lisez au texte et vous montre tout de suite où reprendre. La répétition espacée vous fait réviser au bon moment pour retenir durablement.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><div><b>Choisissez une sourate</b><br><span style="color:var(--mut)">Du verset à la sourate entière, à votre rythme.</span></div></div>
+        <div class="step"><span class="n">2</span><div><b>Récitez à voix haute</b><br><span style="color:var(--mut)">Avec le modèle intégré, votre voix est analysée sur le téléphone.</span></div></div>
+        <div class="step"><span class="n">3</span><div><b>Revoyez les mots signalés</b><br><span style="color:var(--mut)">Les passages à retravailler reviennent au bon moment.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vie-privee">
+    <div class="eyebrow">Vie privée</div>
+    <h2>Vos données restent sur votre téléphone</h2>
+    <p class="sub">Nous n'avons aucun serveur qui collecte vos informations. Tout est expliqué dans notre <a href="politique-confidentialite.html">politique de confidentialité</a>.</p>
+    <div class="priv">
+      <div class="card"><b>Sans compte</b><p>Aucune inscription : ouvrez l'application et c'est prêt.</p></div>
+      <div class="card"><b>Sans publicité</b><p>Ni bannière, ni traceur publicitaire, ni revente de données.</p></div>
+      <div class="card"><b>Sur l'appareil</b><p>Réglages, position et progression restent chez vous.</p></div>
+    </div>
+    <div class="support">
+      <span>Une question, un bug ou une suggestion ? Écrivez-nous : <a href="mailto:contact@mymuslimzen.fr">contact@mymuslimzen.fr</a></span>
+      <a class="btn" href="politique-confidentialite.html">Politique de confidentialité</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 MyMuslim Zen</span>
+  <span><a href="politique-confidentialite.html">Confidentialité</a> · <a href="politique-confidentialite.html#en">Privacy Policy</a> · <a href="mailto:contact@mymuslimzen.fr">Contact</a></span>
+</div></footer>
+</body>
+</html>
