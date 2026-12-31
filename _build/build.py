@@ -86,7 +86,7 @@ def page(lang):
 <meta property="og:locale" content="{t['og_locale']}">
 <meta name="theme-color" content="#07121a">
 <link rel="icon" href="data:image/svg+xml,{e('<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%230d3b3f%22/><path d=%22M15.5 3.5a8.5 8.5 0 1 0 5 15.2A7 7 0 1 1 15.5 3.5Z%22 fill=%22%23e7c27a%22/></svg>')}">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
@@ -182,7 +182,7 @@ def page(lang):
   <span>© 2026 MyMuslim Zen · {t['foot_tag']}</span>
   <span><a href="{privacy_href}">{t['foot_privacy']}</a> · <a href="mailto:{MAIL}">{t['foot_contact']}</a> · {switch}</span>
 </div></footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 </body>
 </html>
 """

@@ -8,8 +8,9 @@ a{color:var(--acc);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .narrow{max-width:820px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:#04211a;padding:8px 12px;border-radius:8px;z-index:20}
-.skip:focus{left:8px}
+.skip{position:absolute;inset-inline-start:8px;top:8px;transform:translateY(-200%);background:var(--acc);color:#04211a;padding:8px 12px;border-radius:8px;z-index:20}
+.skip:focus{transform:none}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
 
 /* En-tête */
