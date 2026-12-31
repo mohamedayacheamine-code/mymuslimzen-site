@@ -14,6 +14,7 @@ SOCIAL = [
     ("Facebook", "https://www.facebook.com/profile.php?id=61598084379334"),
     ("X", "https://x.com/mymuslimzen"),
     ("LinkedIn", "https://www.linkedin.com/company/mymuslimzen/"),
+    ("TikTok", "https://www.tiktok.com/@mymuslim.zen"),
 ]
 FOLLOW = {"fr": "Suivez-nous", "en": "Follow us", "ar": "تابعونا"}
 VIDEO_DATE = {"fr": "2026-12-30T23:09:02+01:00", "en": "2026-12-30T23:48:54+01:00", "ar": "2026-12-30T23:48:54+01:00"}
@@ -78,7 +79,7 @@ def page(lang):
     faq = "".join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in t["faq"])
     privacy_href = "/politique-confidentialite.html" + ("" if lang == "fr" else "#en")
     og_alt = "\n".join(f'<meta property="og:locale:alternate" content="{T[l]["og_locale"]}">' for l in PATHS if l != lang)
-    social = " · ".join(f'<a href="{u}" rel="me noopener" target="_blank">{n}</a>' for n, u in SOCIAL)
+    social = "".join(f'<a class="soc" href="{u}" rel="me noopener" target="_blank">{n}</a>' for n, u in SOCIAL)
     url = SITE + PATHS[lang]
     ld = json.dumps({
         "@context": "https://schema.org",
@@ -133,7 +134,7 @@ def page(lang):
 <link rel="icon" href="data:image/svg+xml,{e('<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%230d3b3f%22/><path d=%22M15.5 3.5a8.5 8.5 0 1 0 5 15.2A7 7 0 1 1 15.5 3.5Z%22 fill=%22%23e7c27a%22/></svg>')}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <script type="application/ld+json">{ld}</script>
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
@@ -229,7 +230,7 @@ def page(lang):
   <span>© 2026 MyMuslim Zen · {t['foot_tag']}</span>
   <span><a href="{privacy_href}">{t['foot_privacy']}</a> · <a href="mailto:{MAIL}">{t['foot_contact']}</a> · {switch}</span>
 </div>
-<div class="wrap foot social"><nav aria-label="{FOLLOW[lang]}">{FOLLOW[lang]} : {social}</nav></div></footer>
+<div class="wrap foot social"><nav aria-label="{FOLLOW[lang]}"><span class="soc-t">{FOLLOW[lang]}</span>{social}</nav></div></footer>
 <script src="/assets/site.js?v=6" defer></script>
 </body>
 </html>
