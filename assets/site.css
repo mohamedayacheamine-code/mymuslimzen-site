@@ -140,6 +140,7 @@ details p{color:var(--mut);margin:0 0 16px}
 
 footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--mut);font-size:.88rem}
 .foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.foot.social{justify-content:center;margin-top:16px;font-size:.9rem;color:var(--mut)}
 
 @media (max-width:1020px){.links{display:none}.aigrid,.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.hero-grid,.how{grid-template-columns:1fr}.hero{padding-top:40px}.hero-media{margin-top:10px}.stats{grid-template-columns:repeat(2,1fr)}.demo{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.tabs button{flex:none}.pane{flex-direction:column;text-align:center;gap:18px}.pane figcaption p{margin-inline:auto}.priv{grid-template-columns:1fr}}

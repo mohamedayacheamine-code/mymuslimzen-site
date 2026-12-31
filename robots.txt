@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_build/
+Disallow: /_deploy/
+
+Sitemap: https://mymuslimzen.fr/sitemap.xml
